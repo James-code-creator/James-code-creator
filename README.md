@@ -1,11 +1,11 @@
 # Hi, I'm James Dubei
 
-Software developer with hands-on experience building full-stack applications, from backend services to simple web front ends. Comfortable across Java, Python, and HTML/CSS, and currently expanding into containerized deployment with Docker.
+Software developer with early hands-on experience contributing to building full-stack applications, from backend services to simple web front ends. Comfortable across Java, C++, and HTML.
 
 ## Featured Project
 
 ### [World Cup Predictor](https://github.com/James-code-creator/World_Cup)
-A full-stack prediction app where users forecast match outcomes and compete on a leaderboard.
+Assisted in building a full-stack prediction app where users forecast match outcomes and compete on a leaderboard.
 
 - Built with **Spring Boot**, **Thymeleaf**, and **Gradle**
 - **Spring Security** for session-based authentication and role-based access (admin-only result entry)
